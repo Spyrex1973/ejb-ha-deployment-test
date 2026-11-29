@@ -1,0 +1,26 @@
+name: EJB V407 Disposable Shadow Preview
+version: "preview3-e1cb0492"
+slug: ejb_v407_disposable_preview
+description: "Disposable read-only acceptance of the verified V407 image; no production writes."
+arch:
+  - amd64
+image: ghcr.io/spyrex1973/ejb-v407-tested-46241020033
+startup: once
+boot: manual
+init: true
+legacy: true
+apparmor: true
+full_access: false
+host_pid: false
+host_network: false
+host_ipc: false
+docker_api: false
+hassio_api: false
+homeassistant_api: false
+map:
+  - type: media
+    read_only: true
+  - type: share
+    read_only: true
+options: {}
+schema: {}
