@@ -1,0 +1,19 @@
+name: EJB Restricted Artifact Transfer
+version: '0.1.1'
+slug: ejb_restricted_artifact_transfer
+description: Fixed artifact and OCI retrieval, no installation
+arch: [amd64]
+image: ghcr.io/spyrex1973/ejb-restricted-transfer-tested-15410075304
+startup: once
+boot: manual
+init: false
+apparmor: true
+map:
+  - type: share
+    read_only: false
+options:
+  artifact_token: ''
+  registry_token: ''
+schema:
+  artifact_token: password
+  registry_token: password
