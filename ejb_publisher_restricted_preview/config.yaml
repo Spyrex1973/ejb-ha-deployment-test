@@ -1,0 +1,26 @@
+name: EJB Publisher Restricted Preview
+version: "accepted"
+slug: ejb_publisher_restricted_preview
+description: "Manual isolated read-only publisher preview."
+arch:
+  - amd64
+image: ghcr.io/spyrex1973/ejb-restricted-publisher-tested-46585488945
+startup: once
+boot: manual
+init: true
+legacy: true
+apparmor: true
+full_access: false
+host_pid: false
+host_network: false
+host_ipc: false
+docker_api: false
+hassio_api: false
+homeassistant_api: false
+map:
+  - type: media
+    read_only: true
+  - type: share
+    read_only: true
+options: {}
+schema: {}
