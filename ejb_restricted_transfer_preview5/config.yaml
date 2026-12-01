@@ -1,0 +1,26 @@
+name: EJB Restricted Transfer Preview 5
+version: 'accepted'
+slug: ejb_restricted_transfer_preview5
+description: Isolated fixed OCI retrieval candidate; no installation authority
+arch: [amd64]
+image: ghcr.io/spyrex1973/ejb-restricted-transfer-tested-15521323493
+startup: once
+boot: manual
+init: false
+apparmor: true
+full_access: false
+host_network: false
+host_pid: false
+host_ipc: false
+docker_api: false
+hassio_api: false
+homeassistant_api: false
+map:
+  - type: share
+    read_only: false
+options:
+  artifact_token: ''
+  registry_token: ''
+schema:
+  artifact_token: password
+  registry_token: password
