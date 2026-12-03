@@ -1,0 +1,38 @@
+name: EJB Music Manager V407 Production
+version: 'accepted'
+slug: ejb_music_manager_v407_production
+description: Guarded V407 filing candidate; preview by default
+arch: [amd64]
+image: ghcr.io/spyrex1973/ejb-v407-production-tested-15699854988
+startup: application
+boot: manual
+init: false
+apparmor: true
+full_access: false
+host_network: false
+host_pid: false
+host_ipc: false
+docker_api: false
+hassio_api: false
+homeassistant_api: false
+map:
+  - type: media
+    read_only: false
+  - type: share
+    read_only: false
+options:
+  mode: preview
+  write_enabled: false
+  max_files: 1
+  workers: 3
+  interval_minutes: 5
+  bridge_handoff_enabled: false
+  bridge_new_per_cycle: 8
+schema:
+  mode: list(preview|verify|pilot|apply)
+  write_enabled: bool
+  max_files: int(1,20)
+  workers: int(1,3)
+  interval_minutes: int(5,1440)
+  bridge_handoff_enabled: bool
+  bridge_new_per_cycle: int(1,12)
