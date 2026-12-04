@@ -1,5 +1,5 @@
 name: EJB Music Manager V407 Single Pilot
-version: 'accepted'
+version: 'accepted-ro1'
 slug: ejb_music_manager_v407_single_pilot
 description: Guarded V407 filing candidate; preview by default
 arch: [amd64]
@@ -17,7 +17,7 @@ hassio_api: false
 homeassistant_api: false
 map:
   - type: media
-    read_only: false
+    read_only: true
   - type: share
     read_only: false
 options:
