@@ -1,0 +1,22 @@
+name: EJB Preview5 Self-AppArmor Acceptance
+version: "8540582f-verified"
+slug: ejb_preview5_self_apparmor_acceptance
+description: Isolated one-shot in-process kernel AppArmor evidence (no production access)
+arch:
+  - amd64
+image: ghcr.io/spyrex1973/ejb-preview5-inprocess-apparmor-20261204
+startup: once
+boot: manual
+init: false
+apparmor: true
+full_access: false
+host_pid: false
+host_network: false
+host_ipc: false
+docker_api: false
+hassio_api: true
+hassio_role: manager
+homeassistant_api: false
+privileged: []
+options: {}
+schema: {}
