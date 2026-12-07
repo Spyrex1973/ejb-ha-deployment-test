@@ -1,7 +1,7 @@
 name: EJB Music Manager V407 Verified Production
-version: 'accepted'
+version: 'ce31-ce305-5fbfacd5ca47'
 slug: ejb_v407_verified_production
-description: Controlled V407 production promotion using exact P1-accepted image; preview by default
+description: CE31 guarded recovery candidate; preview by default, activation gated on immutable registry identity and coordinated rollback
 arch: [amd64]
 image: ghcr.io/spyrex1973/ejb-v407-production-tested-15702644695
 startup: application
@@ -28,6 +28,7 @@ options:
   interval_minutes: 5
   bridge_handoff_enabled: false
   bridge_new_per_cycle: 8
+  ce30_shared_retry_dir: /share/ejb_music_reports/ce31_retry_shared
 schema:
   mode: list(preview|verify|pilot|apply)
   write_enabled: bool
@@ -36,3 +37,4 @@ schema:
   interval_minutes: int(5,1440)
   bridge_handoff_enabled: bool
   bridge_new_per_cycle: int(1,12)
+  ce30_shared_retry_dir: str
