@@ -1,7 +1,7 @@
 name: EJB Music Manager V407 Verified Production
-version: 'ce31-ce305-5fbfacd5ca47'
+version: 'ce33-bfd4334fd478'
 slug: ejb_v407_verified_production
-description: CE31 guarded recovery candidate; preview by default, activation gated on immutable registry identity and coordinated rollback
+description: CE33 guarded recovery candidate; preview by default, activation gated on immutable registry identity and coordinated rollback
 arch: [amd64]
 image: ghcr.io/spyrex1973/ejb-v407-production-tested-15702644695
 startup: application
