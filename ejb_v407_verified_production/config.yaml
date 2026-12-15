@@ -1,5 +1,5 @@
 name: EJB Music Manager V407 Verified Production
-version: u745-20261214-writer-28c92ec9503e
+version: u746-20261215-writer
 slug: ejb_v407_verified_production
 description: CE36 corrected metadata validation and rollback reconciliation
 arch: [amd64]
