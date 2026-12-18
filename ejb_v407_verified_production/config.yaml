@@ -1,5 +1,5 @@
 name: EJB Music Manager V407 Verified Production
-version: u752-20261218-writer-r14
+version: u753-20261218-writer-r15
 slug: ejb_v407_verified_production
 description: CE36 corrected metadata validation and rollback reconciliation
 arch: [amd64]
@@ -30,6 +30,8 @@ options:
   bridge_new_per_cycle: 8
   ce30_shared_retry_dir: /share/ejb_music_reports/ce31_retry_shared
   u745_interrupted_restore_enabled: false
+  r15_continuous_enabled: true
+  r15_batch_ceiling: 20
 schema:
   mode: list(preview|verify|pilot|apply)
   write_enabled: bool
@@ -40,3 +42,5 @@ schema:
   bridge_new_per_cycle: int(1,12)
   ce30_shared_retry_dir: str
   u745_interrupted_restore_enabled: bool
+  r15_continuous_enabled: bool
+  r15_batch_ceiling: int(1,20)
