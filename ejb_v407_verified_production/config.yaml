@@ -1,9 +1,9 @@
 name: EJB Music Manager V407 Verified Production
-version: u746-20261215-writer
+version: u752-20261218-writer-r14
 slug: ejb_v407_verified_production
 description: CE36 corrected metadata validation and rollback reconciliation
 arch: [amd64]
-image: ghcr.io/spyrex1973/ejb-v407-production-tested-15702644695
+image: 127.0.0.1:5007/ejb-writer
 startup: application
 boot: manual
 init: false
